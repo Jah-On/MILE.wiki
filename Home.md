@@ -18,4 +18,4 @@ The two main ways that MIL is more efficient is firstly by using semicolons as i
 
 ## Grouping 
 
-Parenthesis "()", brackets "[]", and curly brackets "{}" are all visible groupings. For invisible groupings, use semicolons ";" at the start and end of a group. For example, "sqrt ; x + 2 ;" will put "x+2" in the radical while "sqrt x + 2" will only put the x in the radical.  
+Parenthesis "( )", brackets "[ ]", and curly brackets "{ }" are all visible groupings. For invisible groupings, use semicolons ";" at the start and end of a group. For example, "sqrt ; x + 2 ;" will put "x+2" in the radical while "sqrt x + 2" will only put the x in the radical.  
