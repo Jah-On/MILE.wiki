@@ -7,6 +7,7 @@ The two main ways that MIL is more efficient is firstly by using semicolons as i
 
 
 ## Current Functions and Key Words
+
 * \+ (plus)
 * \- (minus)
 * \* (times)
@@ -14,3 +15,7 @@ The two main ways that MIL is more efficient is firstly by using semicolons as i
 * abs (one input) - absolute value
 * sqrt (one input) - square root
 * logbase (two inputs) <base> <argument> (i.e. "logbase 3 9 = 2") - log with specific base
+
+## Grouping 
+
+Parenthesis "()", brackets "[]", and curly brackets "{}" are all visible groupings. For invisible groupings, use semicolons ";" at the start and end of a group. For example, "sqrt ; x + 2 ;" will put "x+2" in the radical while "sqrt x + 2" will only put the x in the radical.  
